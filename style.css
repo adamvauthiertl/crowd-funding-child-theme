@@ -1,0 +1,1123 @@
+/* 
+Theme Name:		 Diaper Shower
+Theme URI:		 http://childtheme-generator.com/
+Description:	 Diaper Shower is a child theme of Happy Baby, created by ChildTheme-Generator.com
+Author:			 Adam Vauthier
+Author URI:		 http://childtheme-generator.com/
+Template:		 happy-baby
+Version:		 1.0.0
+Text Domain:	 diaper-shower
+*/
+
+
+/*
+    Add your custom styles here
+*/
+.sc_team_columns_wrap:nth-child(1) .trx_addons_column-1_2 {margin-right: -250px;
+    margin-left: 78px;}
+.sc_line.color_1 .color_1
+ {
+    fill: #dba7a4;
+}
+.sc_line.color_1 .color_2 {
+	fill: #FEBFBC;
+}
+.sc_line.color_3 .color_2 {
+    fill:#93d5ce !important;
+}
+.sc_line.color_3 .color_1 {
+    fill: #70a39d !important;
+}
+
+.single-ignition_product .top_panel_title, .single-ignition_product .header-banner { display:none; }
+.single-ignition_product h1 {
+	margin-top:0;
+	margin-bottom:10px;
+	color:#fec0bc;
+}
+.single-ignition_product h3{
+	color:#93D5CE;
+	margin-top:30px;
+	margin-bottom:0;
+}
+.single-ignition_product .white-h3 h3 { color:#FFF; }
+.single-ignition_product .top_panel { margin-bottom:0; }
+.single-ignition_product .product-wrapper,  .single-ignition_product .id-product-proposed-end,  .single-ignition_product .separator, .single-ignition_product .ign-supportnow, .single-ignition_product .id-product-description { display:none; }
+.single-ignition_product .level-binding { width:47%;
+    display: inline-block;}
+.color_style_link2 .sc_item_descr p {
+	color:#FFF;
+}
+.post_meta {display: none}
+.blog .posts_container .post_item {
+    color: #000;
+	background:#f9f9f9;
+	padding:10px;
+	border-radius: 10px;
+    margin-top: 10px;
+}
+.blog .post_layout_excerpt {
+	color:#000;
+}
+.scheme_default .post_featured.hover_icon .icons a {
+	background-color: #93D5CE;
+}
+.single-post .scheme_default {
+	color:#000;
+}
+
+.page-id-189 .wpb_wrapper p {color: black;}
+
+.mc4wp-form .mc4wp-form-fields input[type="email"] {
+	background-color:#4BD1A0;
+}
+.mc4wp-form .mc4wp-form-fields input[type="email"]::placeholder {
+	color:#465ABB;
+}
+.scheme_dark .sc_button_default.color_style_link2, .scheme_dark .sc_button.color_style_link2:not(.sc_button_simple):not(.sc_button_bordered):not(.sc_button_bg_image) {
+    background-color: #FEBFBC;
+}
+
+.teal-top .scheme_default.sc_services_timeline .sc_services_item_title a {
+    color:#FFF !important;
+}
+
+.scheme_default .sc_blogger_default .sc_blogger_item_excerpt_text {
+    color: #4BD1A0;
+}
+.share-modal{
+	display:none;
+}
+.project-zero { display: none;
+	font-weight: bold;
+    font-size: 28px;
+    font-family: "Caveat",cursive;
+    color: #FEBFBC;
+}
+ h4.supporters {
+	margin-top:20px;
+	margin-bottom:20px;
+	text-align:center;
+	font-size:36px;
+}
+.supporters-comments {
+	text-align:center;
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.supporters-comments img {margin: 0 auto;}
+.product_pledged, .product-goal, .product-goal-digit {
+	font-weight: bold;
+    font-size: 28px;
+    font-family: "Caveat",cursive;
+    color: #FEBFBC;
+}
+.product-goal {
+	margin-bottom:20px;
+}
+.supporters {
+	margin-bottom:100px;
+}
+.product-goal-digit { display: none;
+	float:right;
+}
+.days-left {
+	width:100%;
+	text-align:center;
+	display:inline-block;
+	color:#FEBFBC;
+	font-weight: 700;
+    letter-spacing: -1px;
+    margin: 0.5em 0;
+	font-size:40px;
+	font-family: "Caveat",cursive;
+}
+.hustle-ui.module_id_7 button.hustle-button-close {right: 190px !important; top: 10px !important;}
+.post-1065 .memberdeck #payment-form {
+	margin-bottom:10px !important;
+}
+.ignitiondeck .progress-wrapper {
+	height:60px;
+}
+.product_lower_padding{
+	margin-bottom:80px;
+}
+.diaper-shower-details-goal .product-goal{
+	width: 100%;
+    display: inline-block;
+    color: #FEBFBC;
+    font-weight: 700;
+    font-size: 25px;
+    font-family: "Caveat",cursive;
+}
+.ignitiondeck .progress-bar {
+    background: #fec0bc;
+    background-size: 15px;
+	border-radius: 10px;
+	height:60px;
+}
+.dashboardmenu { display:none; }
+.product_pledged {
+	float:right;
+}
+.contribute-now {
+	width: 100%;
+    text-align: center;
+}
+.ignitiondeck .progress-percentage { 
+	line-height:60px;
+	font-weight: bold;
+    font-family: "Caveat",cursive;
+    color: #FFF;
+}
+.ignitiondeck .progress-bar:after {
+	content:url('https://diapershower.com/wp-content/uploads/2023/07/tickerheart3.png');
+	float:right;
+	width: 10px;
+	margin-top: -13px;
+}
+.ignitiondeck .progress-wrapper {
+    background: rgb(205, 205, 205, .6);
+    border-radius: 10px;
+	font-family: "Caveat",cursive;
+}
+.ignitiondeck .id-product-infobox{
+	background:none;
+}
+.ignitiondeck .id-product-levels a .id-level-desc{
+	display:none;
+}
+.ignitiondeck .id-product-levels a .id-level-title {
+	background:#FFF;
+	border: 2px solid #88d4f2;
+	color:#88d4f2;
+	border-radius:10px;
+}
+.ignitiondeck .id-product-levels a .id-level-title:hover {
+	background:#88d4f2;
+	border-color:#FFF;
+	color:#FFF;
+}
+.ignitiondeck .id-product-levels a .level-group:hover .id-level-title {
+	background:#88d4f2;
+}
+.product-details {
+	color:#000;
+}
+.addthis_inline_share_toolbox { padding-top:10px; }
+.id-widget-wrap.id-complete-deck, .project_updates{
+	display:none;
+}
+.id-product-levels { 
+text-align: left;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.white-text p{
+	color:#FFF !important;
+}
+.single-ignition_product .footer_wrap{
+	margin-top:16px;
+}
+.single-product .price, .single-product .product_meta, .single-product #tab-title-description, .woocommerce-product-gallery__trigger, .woocommerce-MyAccount-navigation-link--downloads {
+	display:none;
+}
+.woocommerce-variation-price .price {
+	display:block;
+}
+.single-product div.product .trx-stretch-width .woocommerce-tabs {
+	padding-top:0;
+}
+.single-product div.product .trx-stretch-width-wrap {
+	padding-top:1.3em;
+}
+.idc_lightbox .project_image {
+	border-radius: 10px 10px 0 0;
+	background-image:url(https://diapershower.com/wp-content/uploads/2023/03/sleeping_baby.jpeg);
+}
+.ignitiondeck.idc_lightbox .form-row.submit input[type=submit], #fivehundred .ignitiondeck.idc_lightbox .form-row.submit input[type=submit], .memberdeck.checkout-wrapper #id-main-submit {
+	background-color:#93D5CE;
+	width:auto;
+	border-radius:10px;
+}
+
+
+.memberdeck form .checklist label:before {
+    display:none;
+}
+
+.ignitiondeck.idc_lightbox form .form-row .select_container, .ignitiondeck.idc_lightbox .form-row.total input {
+	border-radius:10px;
+}
+.ignitiondeck.idc_lightbox .form-row.total .id-currency-symbol {     padding-top: 3px; }
+.ignitiondeck.idc_lightbox .form-row.total input {
+	width:calc(100% - 10px);
+}
+.memberdeck .checkout-title-bar {
+	width:100%;
+	max-width:none;
+	border-radius:10px 10px 0 0;
+}
+.sc_team_default .post_featured {border-radius: 4% !important;}
+.scheme_dark.footer_wrap, .footer_wrap .scheme_dark.vc_row, .bg-footer-style { background-image:none; background-color: #FEBFBC;  color: white; font-weight: 600;}
+.vc_custom_1673644514916 {
+	background-image: url(http://diapershower.com/wp-content/uploads/2017/06/bg-style-3.png?id=503) !important;background-position: 0 0;background-repeat: repeat !important;
+}
+.mc4wp-form .mc4wp-form-fields input[type="email"] { background: white;
+    margin-bottom: 12px;}
+.mc4wp-form .mc4wp-form-fields input[type="submit"] {background-color: #93D5CE !important; border-color: #6eadc7!important; color: #465ABB !important;}
+.scheme_dark.footer_wrap a, .footer_wrap .scheme_dark.vc_row a {color: #465ABB; font-weight: 600;}
+footer .socials_wrap .social_item .social_icon.social_facebook {background-color: #465ABB !important;}
+footer .socials_wrap .social_item .social_icon.social_instagramm {background-color: #FFDA7D !important;}
+footer .socials_wrap .social_item .social_icon.social_pinterest-circled {background-color: #93D5CE !important;}
+
+.scheme_default .number_bottom_go .sc_services_item_number_bottom {background-color: #FEBFBC;}
+.home .scheme_default .sc_blogger_default .sc_blogger_item_excerpt_text
+{color: black !important;}
+.post_featured.hover_icon:hover .mask {opacity: .5 !important; background-color: rgb(217 217 217) !important;}
+.scheme_default .sc_testimonials_item_content {background-color: #fec0bc;}
+.scheme_default .sc_testimonials_item_content:after {color:#fec0bc; }
+.scheme_default .sc_layouts_row_type_normal .sc_layouts_item a, .scheme_default.sc_layouts_row_type_normal .sc_layouts_item a {color: #fec0bc; font-weight: 800;}
+.scheme_default .sc_button_default.color_style_dark, .scheme_default .sc_button.color_style_dark:not(.sc_button_simple):not(.sc_button_bordered):not(.sc_button_bg_image) {background-color: #fec0bc !important;}
+.scheme_default .sc_layouts_menu_nav>li>a:before {background-color: #FEBFBC; }
+.scheme_default .sc_layouts_row_type_normal .sc_layouts_item li li a:hover{
+	color: #465ABB !important;
+}
+.sc_layouts_menu_nav>li.icon-male>ul {
+	margin-left: -6.9em;
+}
+.scheme_default .sc_services_timeline .sc_services_item:hover .sc_services_item_marker {border-color: #FFDA7D; background-color: #FFDA7D;}
+.quotes h2, .scheme_default .sc_testimonials_item_author_title {color: #465ABB !important;}
+.scheme_default strong {color: #465ABB !important;}
+.post_layout_excerpt .info_post_short {display: none;}
+.comments_wrap {display: none;}
+.scheme_dark.sidebar .sidebar_inner .widget {background-color: #93D5CE !important;}
+.scheme_default b, em {color: #465abb !important;}
+li {color: black;}
+.sc_line.color_5 .color_2 {fill: #ffffff !important;}
+.memberdeck #payment-form {
+	width:100%;
+	max-width:none;
+	border-radius: 0 0 10px 10px;
+	margin-bottom:80px !important;
+}
+.single-ignition_product .id-complete-projcont { display:none; }
+.single-ignition_product .id-complete-deck {float:none; width:100%; }
+.project_long_description, .project_faq, .project_video{ display:none; }
+.top_panel {
+	margin-bottom: 2.3rem;
+}
+.ignitiondeck a.learn-more-button {
+	font-family: "Fredoka One",cursive;
+    font-size: 18px;
+	color:#FFF !important;
+    font-weight: 800;
+    font-style: normal;
+    line-height: 1.5em;
+    text-decoration: none;
+    letter-spacing: 0px;
+	background:none !important;
+	background-color: #fec0bc !important;
+	padding: 0.7em 1.1em;
+	border-radius: 14px;
+    border-bottom: 3px solid rgba(0, 0, 0, 0.18) !important;
+	-webkit-border-radius: 14px;
+    -ms-border-radius: 14px;
+}
+.ignitiondeck a.learn-more-button:hover {
+-webkit-transform: translate(0px, 3px);
+    -ms-transform: translate(0px, 3px);
+	color:#FFF !important;
+    transform: translate(0px, 3px);
+    border-bottom: 3px solid transparent !important;
+}
+.page-id-1294 .img_cur {
+	display:none;
+}
+#ajaxsearchliteres1 .item .etc{
+	display:none;
+}
+.yellow-button-white .sc_button_title {color: white;}
+.page-id-1294 .shower-desc {text-align:right;}
+.page-id-1294 .shower-name, .page-id-1294 .shower-desc {	width: 100%;
+    display: inline-block;
+    color: #FEBFBC;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin: 0.5em 0;
+    font-size: 40px;
+    font-family: "Caveat",cursive;
+	width:49%;
+}
+.page-id-1294 .vc_separator {
+	margin: 40px 0 40px 0 !important;
+}
+.topped {margin-top:0 !important; }
+.ignitiondeck form .main-btn, .ignitiondeck form .form-row input[type=submit] {
+    background-image: none;
+	background-color: #FEBFBC;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    border-radius: 10px;
+    border: none;
+    color: #FFF;
+}
+.ignitiondeck form .main-btn:hover, .ignitiondeck form .form-row input[type=submit]:hover {
+    background-image: none;
+    color: #FFF;
+}
+.fes_section.project_end_type {
+	display:none;
+}
+.post-1065 .ignitiondeck .fes_section {
+	margin-bottom:0;
+}
+.post-1065 .ignitiondeck .fes_section h3 {
+	margin-top:10px;
+}
+.nav-account.sc_icons .sc_icons_item_title {
+	margin-top:0;
+	font-weight:800;
+	font-size:13px;
+	font-family: "metropolis",sans-serif;
+	color:#fec0bc;
+}
+.scheme_default .sc_layouts_menu_nav>li>a:hover, .scheme_default .sc_layouts_menu_nav>li.sfHover>a {
+	color:#fec0bc !important;
+}
+.woocommerce ul.products li.product .post_data .button, .woocommerce ul.products li.product .post_data .add_to_cart_button, .woocommerce-page ul.products li.product .post_data .add_to_cart_button {
+	display:none;
+}
+.icon-male:nth-child(2):before {
+	content:"";
+}
+.icon-male:first-child .sf-with-ul span {
+	display:none;
+}
+.icon-male:first-child:before {
+	color:#fec0bc;
+	cursor:pointer;
+	content:"\f007";
+	font-family:'Font Awesome 5 Free';
+	font-size:18px;
+	padding: 13px 0 0 0 !important;
+}
+.wpmenucart-icon-shopping-cart-0, .wpmenucart-icon-shopping-cart-0:before {
+	color:#fec0bc;
+}
+.woocommerce-page.sidebar_left .content {
+	width:100%;
+}
+.scheme_default .sc_layouts_menu_nav>li li.current-menu-item>a, .scheme_default .sc_layouts_menu_nav>li.current-menu-parent>a, .scheme_default .sc_layouts_menu_nav>li.current-menu-ancestor>a {
+    color: #465ABB !important;
+}
+.mc4wp-form .mc4wp-form-fields input[type="email"] {color: #465abb;}
+.scheme_dark.footer_wrap h5 {font-size: 26px !important;}
+.scheme_default .sc_layouts_row_type_normal .sc_layouts_item .header-shower-button { font-weight:400; font-size:18px; }
+.mc4wp-form {width: 70% !important;}
+.memberdeck button, .memberdeck input[type="submit"], .memberdeck form .form-row input[type="submit"] {
+	    border-radius: 14px;
+    border-bottom: 3px solid rgba(0, 0, 0, 0.18) !important;
+	 padding: 1.2em 2.4em;
+}
+.page-id-1065 .vc_row-o-content-middle {
+	display:none !important;
+}
+.ignitiondeck form .form-row.pretty_dropdown {
+	display:inline-block;
+}
+
+.memberdeck .dashboardmenu li.dashtab.creator_profile, .memberdeck .dashboardmenu li.dashtab.dashboard,
+.memberdeck .dashboardmenu li.dashtab.backer_profile, .dashtab.orders, .project-item-wrapper .option-list [title='Upload File'] {
+	display:none;
+}
+.scheme_default .woocommerce ul.products li.product .post_header a {font-weight: 400 !important;}
+[class^="icon-"]:before, [class*=" icon-"]:before {display: none !important;}
+.scheme_default .post_featured.hover_icon .icons a {background: none; border: none; width: 100%; height: 100%;}
+.product .post_featured.hover_icon .mask {display: none;}
+#menu-item-2026 a.sf-with-ul:before {
+	color:#fec0bc;
+	cursor:pointer;
+	content:"\f007";
+	font-family:'Font Awesome 5 Free';
+	font-size:18px;
+	padding:0 !important;
+	bottom:10px;
+	margin-left:-12px;
+	opacity:1;
+	margin-right:10px;
+}
+#menu-item-2026 a.sf-with-ul{
+	
+}
+.single-ignition_product .vc_row-o-content-middle, .page-template-findshower .vc_row-o-content-middle {
+	display:none !important;
+}
+.scheme_default .woocommerce table.cart td+td a, .scheme_default .woocommerce #content table.cart td+td a, .scheme_default .woocommerce-page table.cart td+td a, .scheme_default .woocommerce-page #content table.cart td+td a, .scheme_default .woocommerce table.cart td+td span, .scheme_default .woocommerce #content table.cart td+td span, .scheme_default .woocommerce-page table.cart td+td span, .scheme_default .woocommerce-page #content table.cart td+td span, .scheme_default .woocommerce table.shop_table td span.amount, .scheme_default .woocommerce .quantity input.qty, .scheme_default .woocommerce #content .quantity input.qty, .scheme_default .woocommerce-page .quantity input.qty, .scheme_default .woocommerce-page #content .quantity input.qty, .scheme_default .woocommerce table.shop_table .cart-subtotal .amount, .scheme_default .woocommerce-page table.shop_table .cart-subtotal .amount, .scheme_default .woocommerce table.shop_table .shipping td, .scheme_default .woocommerce-page table.shop_table .shipping td, .scheme_default table td, .scheme_default table th + td, .scheme_default table td + td, .scheme_default .woocommerce div.product form.cart .variations th.label, .scheme_default .woocommerce div.product form.cart .variations td.label , .scheme_default #add_payment_method #payment div.payment_box, .scheme_default .woocommerce-cart #payment div.payment_box, .scheme_default .woocommerce-checkout #payment div.payment_box{ 
+	color:#000;
+}
+.wc-stripe-elements-field, .wc-stripe-iban-element-field{
+height:30px;
+}
+.woocommerce-terms-and-conditions-wrapper p {
+	text-align:right;
+}
+.woocommerce-terms-and-conditions-wrapper .woocommerce-form__input.woocommerce-form__input-checkbox.input-checkbox 
+{
+	float: right;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.InputContainer .InputElement {
+    height: 40px;
+}
+.scheme_default .woocommerce div.product p.price, .scheme_default .woocommerce div.product span.price, .scheme_default .woocommerce span.amount, .scheme_default .woocommerce-page span.amount {
+	color:#465ABB;
+}
+#ajaxsearchlite1 .probox .proinput input, div.asl_w .probox .proinput input {font-size: 17px;}
+.scheme_default .sc_layouts_menu_nav>li.current-menu-item>a, .scheme_default .sc_layouts_menu_nav>li.current-menu-parent>a, .scheme_default .sc_layouts_menu_nav>li.current-menu-ancestor>a{
+	color:#5463c7 !important;
+}
+
+.single-post .wp-block-image {
+	padding-bottom:10px;
+}
+.single .scheme_dark.sidebar li > a:hover {
+    color: #5463c7;
+}
+.single .widget li {
+	line-height:20px;
+	margin: 20px 0;
+} 
+.page-id-144 .sc_title_extra .sc_item_subtitle {
+	color:#FFF !important;
+}
+.page-id-144 .wpcf7-submit {
+	width: 70%;
+    margin-left: 94px !important;
+}
+.socials_wrap .social_item .social_facebook:after, .a2a_kit.share .social_facebook:after  {
+	font-family: "fontello";
+    content: "\e873";
+    font-size: 24px;
+    line-height: 46px;
+}
+.a2a_kit.share .social_twitter:after {
+		font-family:"fontello";
+content: '\e89a';
+	font-size: 24px;
+    line-height: 46px;
+}
+.socials_wrap .social_item .social_instagramm:after, .a2a_kit.share .social_instagramm:after {
+	font-family:"fontello";
+	content:'\e87e';
+}
+.socials_wrap .social_item .social_pinterest-circled:after {
+	font-family:"fontello";
+	content:'\e8a7';
+}
+.a2a_kit.share .social_email:after{
+	font-family:"fontello";
+	content: '\e91b';
+	font-size: 24px;
+    line-height: 46px;
+}
+.footer_wrap .sc_layouts_item {
+	width: 100%;
+    text-align: left;
+}
+.scheme_dark.sidebar ul>li:before {background-color: #465abb;}
+.scheme_default input[type="text"]:focus, .scheme_default input[type="number"]:focus, .scheme_default input[type="email"]:focus, .scheme_default input[type="tel"]:focus, .scheme_default input[type="search"]:focus, .scheme_default input[type="password"]:focus, .scheme_default .select_container:hover, .scheme_default select option:hover, .scheme_default select option:focus, .scheme_default .select2-container .select2-choice:hover, .scheme_default textarea:focus, .scheme_default textarea.wp-editor-area:focus, .scheme_default #buddypress .dir-search input[type="search"]:focus, .scheme_default #buddypress .dir-search input[type="text"]:focus, .scheme_default #buddypress .groups-members-search input[type="search"]:focus, .scheme_default #buddypress .groups-members-search input[type="text"]:focus, .scheme_default #buddypress .standard-form input[type="color"]:focus, .scheme_default #buddypress .standard-form input[type="date"]:focus, .scheme_default #buddypress .standard-form input[type="datetime-local"]:focus, .scheme_default #buddypress .standard-form input[type="datetime"]:focus, .scheme_default #buddypress .standard-form input[type="email"]:focus, .scheme_default #buddypress .standard-form input[type="month"]:focus, .scheme_default #buddypress .standard-form input[type="number"]:focus, .scheme_default #buddypress .standard-form input[type="password"]:focus, .scheme_default #buddypress .standard-form input[type="range"]:focus, .scheme_default #buddypress .standard-form input[type="search"]:focus, .scheme_default #buddypress .standard-form input[type="tel"]:focus, .scheme_default #buddypress .standard-form input[type="text"]:focus, .scheme_default #buddypress .standard-form input[type="time"]:focus, .scheme_default #buddypress .standard-form input[type="url"]:focus, .scheme_default #buddypress .standard-form input[type="week"]:focus, .scheme_default #buddypress .standard-form select:focus, .scheme_default #buddypress .standard-form textarea:focus, .scheme_default #buddypress form#whats-new-form textarea:focus, .scheme_default #booked-page-form input[type="email"]:focus, .scheme_default #booked-page-form input[type="text"]:focus, .scheme_default #booked-page-form input[type="password"]:focus, .scheme_default #booked-page-form textarea:focus, .scheme_default .booked-upload-wrap:hover, .scheme_default .booked-upload-wrap input:focus {
+	color: #000;
+}
+.memberdeck .checkout-title-bar span.active:after {
+	border-bottom: 3px solid #5463c7;
+}
+.memberdeck form a {
+	color:#5463c7;
+}
+.related.products h2{
+	text-transform:capitalize;
+}
+.scheme_dark .menu_side_inner, .scheme_dark .menu_mobile_inner {color: #fdc0bc;
+    background-color: #ffffff;
+    height: 43%;}
+.menu_mobile .menu_mobile_nav_area > ul > li > a {color: #465abb;}
+.scheme_default input[type="text"] {border-color: none;
+    background-color: white;}
+
+.post-type-archive.blog_mode_shop .header-banner {
+	display:none;
+}
+#mobile h2 {color: #fec0bc !important; text-shadow: 1.5px 1.5px 4px #fff;}
+#mobile p {color: black; text-shadow: 2px 1px 1px #fff; }
+#mobile, #footer-village-mobile, #footer-mobile, .about-mobile {display: none;}
+.menu_mobile .menu_mobile_nav_area .open_child_menu {font-size: 28px; top: -11px !important;}
+@media (max-width: 600px) {
+	.find3 {padding-top: 35px;}
+	#when h2 {width: 70%; margin: auto;}
+	.page-id-144 .wpcf7-submit {width: 85%;
+    margin-left: 45px !important;}
+	.sib-form-block {text-align: center!important;}
+	.scheme_dark .wpcf7-form .wpcf7-submit {margin: auto !important;}
+	.woocommerce table.my_account_orders td, .woocommerce table.my_account_orders th {padding: 10px 5px 7px !important;}
+	.scheme_default .woocommerce .woocommerce-message:before, .scheme_default .woocommerce .woocommerce-info:before{ display: none;}
+	.post-801 .woocommerce {    display: flex;
+    flex-direction: column;}
+	.post-801 .woocommerce-MyAccount-navigation, .post-801 .woocommerce-MyAccount-content {width: 100% !important;}
+	.woocommerce-info::before {display: none;}
+	.woocommerce form .form-row {width: 100%;}
+	fieldset {padding: 1em .5em;}
+	.woocommerce-error, .woocommerce-info, .woocommerce-message {padding: 1em 1em 1em 1em;}
+	.woocommerce .button, .woocommerce-page .button, .woocommerce a.button, .woocommerce .woocommerce-message .button {padding: 9px 7px 8px !important;}
+	.header-banner {margin-top: 45px !important;}
+	.post-1065 {margin-top: 25px !important;}
+	.woocommerce-account .woocommerce-MyAccount-navigation {width: 35%;  margin-top: 8px;}
+	.woocommerce-account .woocommerce-MyAccount-content { width: 56%; margin-top: 20px;}
+	.asl_w_container {margin-top: 15px !important;}
+	.single-ignition_product .content_wrap { width: 100% !important; }
+	.single-ignition_product .vc_row.vc_column-gap-30 { margin-left:0; margin-right:0; flex-flow:column; }
+	.single-ignition_product .footer_wrap {
+		margin-top:0;
+	}
+	.single-ignition_product .product-details, .mobile-center{
+		text-align:center;
+	}
+	.single-ignition_product .product-details h1 {
+		font-size:52px; text-align:center; margin-bottom:20px; margin-top:5px;
+	}
+	.single-ignition_product .supporters {
+		margin-bottom:70px;
+		
+	}
+	.product_lower_padding{
+		margin-bottom:0px;
+	}
+	.single-ignition_product .topped {
+		text-align:center; font-size:20px;
+	}
+	.diaper-shower-details-goal {
+		text-align:center;
+	}
+	.project-goal-text {
+		margin-top:10px;
+		display:inline-block;
+	}
+	.days-left {
+		font-size:30px;
+	}
+	.project-zero {
+		float:left;
+	}
+	.sc_team_columns_wrap:nth-child(1) .trx_addons_column-1_2 {margin: 0 auto !important;}
+	.sc_team_item {margin-bottom: 0 !important;}
+	.sc_team_columns_wrap:nth-child{2} {display: none;}
+	.vc_custom_1673148344169 {display: flex;
+    flex-flow: column-reverse;
+    margin-top: 30px;}
+	.vc_custom_1673148344169 .vc_empty_space {display: none;}
+	.page-id-1294 .shower-name, .page-id-1294 .shower-desc {font-size: 28px !important; line-height: 25px;}
+	.vc_custom_1498565053317 {padding-right: 1em !important; padding-left: 1em !important;}
+	.modalbody { width: 332px !important;
+    height: 456px !important; background-size: cover !important;
+    margin-left: -10px;
+    background-position: center !important;}
+	.modal-content{padding-top: 93px !important;
+    margin: 0;
+    width: 219px !important;
+    text-align: center;}
+	.project_fesubmit, .project_fesave {width: 100% !important;}
+	.scheme_dark .menu_mobile_close:before, .scheme_dark .menu_mobile_close:after {border-color: #465abb; color: #465abb;}
+	.menu_mobile_close:before {
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+		transform: rotate(45deg);}
+.menu_mobile .menu_mobile_nav_area > ul > li li, .menu_mobile .menu_mobile_nav_area > ul > li li > a {color: #465abb;}
+scheme_dark .menu_mobile_close:before, .scheme_dark .menu_mobile_close:after {
+    border-color: #465abb;
+}
+.menu_mobile_close:before, .menu_mobile_close:after {
+    content: ' ';
+	display:block !important;
+    position: absolute;
+    z-index: 2;
+    left: 38%;
+    top: 50%;
+    width: 25%;
+    height: 0;
+    margin-top: -1px;
+    -webkit-box-sizing: border-box;
+    -ms-box-sizing: border-box;
+    box-sizing: border-box;
+	border-top: 2px solid #fff;}
+	
+	.vc_custom_1498565053317 .sc_layouts_column_align_left {float: left; width: 35% !important; margin-bottom: 15px;}
+	.vc_custom_1498565053317 .sc_layouts_column_align_right {width: 65% !important;  float: right;}
+	.scheme_default .sc_layouts_item_icon {font-size: 3.5em;}
+	header .wpb_wrapper:nth-child(2) {display: none !important;}
+.mobile_device .menu_mobile .sc_layouts_logo img, .mobile_layout .menu_mobile .sc_layouts_logo img {margin-left: 20px;}
+#footer-village, .vc_custom_1676956523338, .about-desktop {display: none}
+	#mobile {display:block !important;}
+	.gift-love-hero {font-size: 65px !important;}
+	.sc_item_descr.sc_align_center {max-width: 85% !important;}
+	.scheme_default .sc_team_default .sc_team_item_subtitle {margin-top: 5px !important;}
+	.sc_team_item_subtitle {margin-top: 5px !important;}
+	#footer-village-mobile, #footer-mobile {display: block; margin-top:20px;}
+	.about-mobile {display: block;}
+	.extra_size p {font-size: 24px !important;}
+	.scheme_default .sc_button_default.color_style_dark, .scheme_default .sc_button.color_style_dark:not(.sc_button_simple):not(.sc_button_bordered):not(.sc_button_bg_image) {padding: 6px !important;}
+}
+.search_mobile, .mobile_device .menu_mobile .socials_mobile, .mobile_layout .menu_mobile .socials_mobile {display: none;}
+
+
+.icon-th:before, .icon-th-list:before {
+	display:inline-block !important;
+}
+.page-id-800 input[type="text"], .page-id-800 input::placeholder { color:#000; border-bottom: 1px solid #eee; }
+.page-id-800 .scheme_default input[type="tel"], .page-id-800 .scheme_default input[type="email"] { background:#FFF; color:#000; border-bottom: 1px solid #eee;}
+.page-id-222 .sc_title_extra .sc_item_subtitle { color:#FFF !important; }
+.wpkqcg_qrcode_wrapper, .sms-form { display:none; }
+.fa-qrcode, .fa-sms, .fa-facebook-messenger {
+	background:rgb(75, 209, 160);
+	color:#FFF;
+	width:42px;
+	height:42px;
+	border-radius:26px;
+	vertical-align: top;
+	cursor:pointer;
+	transition: all .2s ease-in-out;
+	margin: 0 2.5px;
+}
+.fa-qrcode:before, .fa-sms:before, .fa-facebook-messenger:before {
+    color: #FFF;
+    font-size: 26px;
+    width: 42px;
+    text-align: center;
+    display: inline-block;
+    padding-top: 9px;
+}
+.fa-qrcode:hover, .fa-sms:hover, .fa-facebook-messenger:before {
+transform: translateY(-4px);
+    color: #fff;
+    text-decoration: none;
+}
+a .wpkqcg_qrcode_wrapper {
+	color:#000;
+}
+.qrclick {
+	margin-left: 12px;
+    margin-top: -15px;
+}
+.jquery-modal {
+	z-index:9999;
+}
+
+#share-modal h1 {
+	font-size:30px;
+	margin-top: 0;
+    margin-bottom: 10px;
+    color: #fec0bc;
+}
+#share-modal h2 {
+	margin-top:30px;
+	margin-bottom:0px;
+	color: #fec0bc;
+	font-size:30px;
+}
+#share-modal .copy-shower-link{
+	background-color:#eee;
+	border-radius:5px;
+	margin-top:5px;
+	padding:20px 10px;
+	margin-bottom:5px;
+	cursor:pointer;
+}
+
+#share-modal .copy-shower-link i{
+	float:right;
+	color:#000;
+	font-size:18px;
+}
+#wpcf7-f2471-p2266-o1 { margin-top:0px; }
+#share-modal .wpcf7-submit, #share-modal textarea { margin:0px; }
+.scheme_default .share_shower .sc_button.color_style_dark:not(.sc_button_simple):not(.sc_button_bordered):not(.sc_button_bg_image){
+		background-color:#93D5CE !important;
+	width:100%;
+	font-size: 15px;
+    padding: 1em 1.4em;
+	text-align:center;
+}
+#share-modal .tiny-text{
+	font-size:10px;
+	color:#000;
+	display:none;
+	position: absolute;
+    right: 42px;
+}
+#share-shower-link { display:none; }
+.notification.green a {
+	color: #008000;
+    text-decoration: underline;
+}
+@media (min-width: 800px) {
+	.hide-desktop {
+		display:none;
+	}	
+}
+@media (max-width: 767px) {
+	.woocommerce-MyAccount-navigation {
+		display:flex;
+	}
+	.woocommerce-MyAccount-navigation ul {
+			display:flex;
+			flex-flow: column-reverse;
+	} 
+	.woocommerce-MyAccount-navigation-link--dashboard{
+		order:5;
+	}
+	.woocommerce-MyAccount-navigation-link--my-shower {
+		order:4;
+	}
+	.woocommerce-MyAccount-navigation-link--my-gifters {
+		order:3;
+	}
+	.woocommerce-MyAccount-navigation-link--edit-account {
+		order:2;
+	}
+	.woocommerce-MyAccount-navigation-link--edit-address {
+		order:1;
+	}
+	
+	header .vc_col-sm-4{
+		width:33% !important;
+		display:inline-block;
+		vertical-align: top;
+		z-index:10000;
+	}
+	.sc_layouts_menu_mobile_button {
+    float: right;
+	}
+	header .hide-desktop nav {
+		display:none;
+	}
+	header .hide-desktop {
+		position:fixed;
+		top:0 !important;
+		z-index:100000;
+	}
+	.menu_mobile.opened {
+    height: 120%;
+	}
+	.wpmenucartli:last-child
+	{
+		display:none;
+	}
+	#breadcrumb_top {
+	    margin-bottom: 0 !important;
+	}
+	.top_panel {
+    	margin-bottom: 0rem !important;
+	}
+	.ignitiondeck form .form-row.twothird, .ignitiondeck form .twothird {
+		width:100% !important;
+	}
+	.copy-shower-link {
+		max-width:100%;
+	}
+	#share-modal {
+		width:100%;
+	}
+	#share-modal .modalbody {
+		width: 100% !important;
+		height: auto !important;
+	}
+	.scheme_default .woocommerce table.shop_table td.woocommerce-store-credit-expiry, .scheme_default .woocommerce table.shop_table th.woocommerce-store-credit-expiry {
+		display:none;
+	}
+	.scheme_default .woocommerce table.shop_table td.woocommerce-store-credit-code {
+		max-width:100px;
+	}
+	.memberdeck .checkout-terms-wrapper .main-submit-wrapper, .memberdeck .checkout-terms-wrapper .idc-terms-checkbox {
+		display:block;
+		width:auto;
+		height:auto;
+		padding: 0;
+	    text-align: center;
+	}
+}
+
+.single-post .content ul {list-style: disc;}
+.scheme_default .woocommerce-form-login__rememberme input[type="checkbox"] + span:before {
+	content:'';
+	display:none;
+}
+.ignitiondeck .notification.green {
+	background: #fec0bc;
+	color:#FFF;
+	border:none;
+	box-shadow:none;
+	-webkit-box-shadow:none;
+}
+.notification.green a {
+	color:#465ABB;
+}
+.sms-form-holder {
+	padding:10px 0;
+	display:none;
+}
+.sms-form {
+	display:flex;
+	justify-content:space-between;
+}
+.sms-form input {
+	width:40%; display:inline-block;
+}
+.sms-message {
+	display:none;
+}
+.sms-form .button{
+	padding: 5px;
+    word-wrap: break-word;
+    width: 15%;
+    white-space: normal;
+	-webkit-appearance: none;
+    cursor: pointer;
+    display: inline-block;
+    text-transform: none;
+    white-space: nowrap;
+    padding: 1.1em 0.65em;
+	color:#FFF;
+	background-color: #93D5CE;
+	border-radius:14px;
+	font-family: "Fredoka One",cursive;
+    font-size: 18px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.5em;
+    text-decoration: none;
+    letter-spacing: 0px;
+}
+.email-invite-response-output {
+	display:none;
+}
+.sib-form .input:not(textarea),.sib-form .input__button {
+	width: 100%;
+    height: auto !important;
+}
+.input--hidden {
+	display:none;
+}
+.wpcf7-form label {    text-align: left;
+    float: left;
+    margin-left: 15%;}
+.wpcf7 input:not([type="submit"]):not([type="radio"]):not([type="checkbox"]) {    width: 75%;
+    background-color: white;
+    border-color: #ffda7d;}
+.wpcf7-submit {margin-top: 28px !important;
+    margin-left: -163px !important;
+    background-color: #465abb !important;
+}
+
+.footer_custom .sib-input .entry__specification, .footer_custom .sib-input .entry__label {display: none !important;}
+.footer_custom .sib-form .entry__field {border: white !important; border-radius: 14px !important;}
+.footer_custom .sib-form .input:last-child {    background-color: white !important;
+    border-color: white !important;
+    padding: 1.1em 1.9em !important ;}
+.footer_custom .sib-form {padding: 0 !important;}
+.footer_custom .sib-container {padding: 0px 14px !important;}
+.footer_custom .sib-form-block__button {
+    font-family: "Fredoka One",cursive !important;
+    color: #FFFFFF;
+    background-color: #465abb !important;
+    border-radius: 14px !important;
+    padding: 14px 20px !important;}
+.sib-form .entry__field {border: 1px solid #ffffff !important;}
+.sidebar .social_icon {
+	width: 46.5px;
+    height: 46.5px;
+    display: inline-block;
+    border: 1px solid white;
+    text-align: center;
+    border-radius: 100%;
+	margin-right:10px;
+}
+.scheme_dark.sidebar a.social_icon:hover {
+	color:#fff;
+}
+#share-modal .social_icon{
+	display:inline-block;
+	background: rgb(75, 209, 160);
+    color: #FFF;
+    width: 42px;
+    height: 42px;
+    border-radius: 26px;
+    vertical-align: top;
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+    margin: 0 2.5px;
+	text-align:center;
+}
+#share-modal .social_icon:hover{
+    transform: translateY(-4px);
+    color: #fff;
+    text-decoration: none;
+}
+.scheme_default .single-product div.product .woocommerce-tabs .panel ul li {list-style: disc;}
+.icon-image:after {
+	font-family: "Font Awesome 5 Free";
+	content: '\f03e';
+    font-size: 24px;
+    line-height: 46px;
+}
+.icon-smile-beam:after {
+	content: '\f5b8'; 
+	font-family: "Font Awesome 5 Free";
+    font-size: 24px;
+    line-height: 46px;
+}
+#home-modal {
+	background:none;
+	box-shadow:none;
+	-webkit-box-shadow:none;
+	border-radius:0 !important;
+	padding:0;
+	margin:0;
+	-webkit-border-radius: 0 !important;
+}
+#home-modal .wpb_wrapper.vc_figure {
+	border-radius:0;
+}
+#home-modal a.close-modal {
+	background:none;
+}
+#home-modal a.close-modal:after {
+	content: "\f00d";
+    font-family: 'FontAwesome';
+	color:#FFF;
+	font-size:24px;
+    display: block;
+	text-indent: 0;
+}
+.form-row.project_fesave.form-row.half.right {
+	float:right;
+}
+#idc_checkout_extra_fields_anon button {
+	background:#F6F7F7 !important;
+}
+
+em-emoji-picker {
+    position: absolute;
+    top: 1145px;
+    left: 188px;
+	display:none;
+}
+
+#giphy{
+	width:400px;
+	height:300px;
+	position:absolute;
+	top:1245px;
+	left:100px;
+	display:none;
+	background:#FFF;
+	overflow-y:scroll;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    --border-radius: 15px;
+    --category-icon-size: 18px;
+    --font-family: -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+    --font-size: 15px;
+    --preview-placeholder-size: 21px;
+    --preview-title-size: 1.1em;
+    --preview-subtitle-size: .9em;
+    --shadow-color: 0deg 0% 0%;
+    --shadow: .3px .5px 2.7px hsl(var(--shadow-color)/.25),.4px .8px 1px -3.2px hsl(var(--shadow-color)/.25),1px 2px 2.5px -4.5px hsl(var(--shadow-color)/.25);
+}
+#giphy #results{
+	display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+#giphy .title-search-bar {
+	width:68%;
+	padding:10px 2%;
+	margin:auto;
+	display:inline-block;
+}
+#giphy .title-search-bar input[type="text"] {
+	-webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: #fff;
+    border-color: #eee;
+    border-radius: 6px;
+    border-style: solid;
+    border-width: 1px;
+    box-shadow: none;
+    box-sizing: border-box;
+    color: #222f3e;
+    font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    margin: 0;
+    min-height: 34px;
+    outline: 0;
+    padding: 5px 5.5px;
+    resize: none;
+    width: 100%;
+}
+.giphy-close {
+	display:inline-block;
+	width:20%;
+	cursor:pointer;
+	text-align:right;
+}
+.giphy-close svg {
+	vertical-align: text-bottom;
+	display:inline-block;
+}
+.gif-box{	
+	width: 45%;
+    display: inline-block;
+}
+.comment{
+	display:block;
+	padding: 15px 20px;
+	border-radius: 10px;
+    box-shadow: var(--shadow);
+	--shadow-color: 0deg 0% 0%;
+    --shadow: .3px .5px 2.7px hsl(var(--shadow-color)/.45),.4px .8px 1px -3.2px hsl(var(--shadow-color)/.45),1px 2px 2.5px -4.5px hsl(var(--shadow-color)/.45);
+	margin-bottom:20px;
+	font-size:22px;
+	width: 42%;
+    display: inline-block;
+}
+.comment .gifter span {
+	font-weight:bold;
+}
+.comment .gifter {
+	text-align:center;
+	font-size:18px;
+}
+.comment .text{
+	margin-top:15px;
+	margin-bottom:15px;
+	text-align:center;
+	color: #93d5ce;
+	font-family: metropolis, sans-serif;
+	font-weight:bold;
+	line-height:22px;
+}
+#finaldescStripeCheckout {
+	display:none !important;
+}
+@media (max-width: 600px) {
+	.comment{ width: 100%; }
+}
+
+.vc_custom_1673148344169  {
+	position: relative;
+    z-index: 0;
+}
